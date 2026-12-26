@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=docker
-PKG_VERSION:=29.10.0
+PKG_VERSION:=29.10.2
 PKG_RELEASE:=1
 PKG_LICENSE:=Apache-2.0
 PKG_LICENSE_FILES:=LICENSE
@@ -10,8 +10,8 @@ PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_GIT_URL:=github.com/docker/cli
 PKG_GIT_REF:=v$(PKG_VERSION)
 PKG_SOURCE_URL:=https://codeload.$(PKG_GIT_URL)/tar.gz/$(PKG_GIT_REF)?
-PKG_HASH:=7b955259e070e839586faff4957ce71484380f3aff5caf519470c1448f9e9192
-PKG_GIT_SHORT_COMMIT:=fdd4b8e # SHA1 used within the docker executables
+PKG_HASH:=484b866122bdd9a6487cba611b1dc8cd0fa1f5103555ea6fcfd313f3350b486b
+PKG_GIT_SHORT_COMMIT:=57d3ebd # SHA1 used within the docker executables
 
 PKG_MAINTAINER:=Gerard Ryan <G.M0N3Y.2503@gmail.com>
 
